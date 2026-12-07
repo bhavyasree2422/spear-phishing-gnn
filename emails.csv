@@ -1,0 +1,1001 @@
+sender,receiver,subject,time,is_phishing
+it@company.com,it@company.com,New Policy Update,16:07,0
+admin@company.com,john@company.com,New Policy Update,14:03,0
+sneha@company.com,ceo@company.com,Meeting Tomorrow,12:02,0
+rahul@company.com,manager@company.com,Client Feedback,11:36,0
+finance@company.com,coo@company.com,Leave Request,14:23,0
+priya@company.com,sales@company.com,Invoice Attached,18:34,0
+support@company.com,sneha@company.com,Training Session,10:52,0
+support@company.com,cfo@company.com,Performance Review,17:59,0
+it-support-fake@gmail.com,admin@company.com,Confidential: Wire Transfer Needed,01:49,1
+john@company.com,hr@company.com,Holiday Schedule,14:21,0
+coo_fake@gmail.com,ceo@company.com,Verify Your Login Immediately,00:16,1
+client@gmail.com,finance@company.com,Meeting Tomorrow,10:40,0
+hr@company.com,finance@company.com,Leave Request,17:47,0
+cfo_fake@yahoo.com,admin@company.com,Urgent: Gift Cards Required,22:40,1
+cfo_fake@yahoo.com,cfo@company.com,Verify Your Login Immediately,00:56,1
+ceo@company-secure.com,cfo@company.com,Confidential: Wire Transfer Needed,23:24,1
+ceo@company.com,cfo@company.com,Invoice Attached,09:08,0
+ceo_fake@outlook.com,admin@company.com,Security Alert - Action Required,01:21,1
+admin-fake@hotmail.com,cfo@company.com,Your Account Will Be Blocked,02:28,1
+finance@company.com,rahul@company.com,Invoice Attached,13:20,0
+admin@company.com,finance@company.com,Training Session,11:51,0
+finance@company.com,john@company.com,Holiday Schedule,10:55,0
+arjun@company.com,arjun@company.com,New Policy Update,11:53,0
+cfo@company.com,ceo@company.com,Performance Review,14:44,0
+john@company.com,coo@company.com,Client Feedback,12:45,0
+sneha@company.com,support@company.com,Budget Discussion,11:10,0
+john@company.com,support@company.com,Team Lunch,10:46,0
+hr_fake@outlook.com,hr@company.com,Urgent: Approve Payment,23:11,1
+ceo_fake@outlook.com,finance@company.com,Password Expired - Reset Now,01:44,1
+hr_fake@outlook.com,admin@company.com,Confidential: Wire Transfer Needed,23:52,1
+admin@company.com,priya@company.com,Holiday Schedule,16:33,0
+priya@company.com,hr@company.com,Budget Discussion,10:49,0
+john@company.com,cfo@company.com,Performance Review,14:18,0
+client@gmail.com,cfo@company.com,Invoice Attached,09:00,0
+hr@company.com,finance@company.com,Project Update,11:17,0
+coo@company.com,rahul@company.com,Weekly Report,16:33,0
+priya@company.com,admin@company.com,Holiday Schedule,14:37,0
+coo@company.com,coo@company.com,Performance Review,15:24,0
+admin-fake@hotmail.com,finance@company.com,Your Account Will Be Blocked,03:12,1
+hr@company.com,cfo@company.com,Meeting Tomorrow,18:47,0
+hr@company.com,hr@company.com,Performance Review,18:25,0
+sales@company.com,ceo@company.com,Project Update,18:27,0
+cfo@company.com,arjun@company.com,Meeting Tomorrow,11:10,0
+admin-fake@hotmail.com,finance@company.com,Your Account Will Be Blocked,03:30,1
+priya@company.com,sneha@company.com,Budget Discussion,15:55,0
+finance@company.com,cfo@company.com,New Policy Update,13:51,0
+cfo_fake@yahoo.com,finance@company.com,Urgent: Gift Cards Required,00:46,1
+rahul@company.com,coo@company.com,Client Feedback,13:51,0
+support@company.com,cfo@company.com,Training Session,18:21,0
+ceo@company-secure.com,admin@company.com,Verify Your Login Immediately,03:56,1
+priya@company.com,cfo@company.com,Weekly Report,17:31,0
+it-support-fake@gmail.com,hr@company.com,Click This Link To Verify Your Account,03:48,1
+admin@company.com,admin@company.com,Meeting Tomorrow,18:56,0
+support@company.com,ceo@company.com,New Policy Update,15:51,0
+sales@company.com,cfo@company.com,Leave Request,17:34,0
+john@company.com,rahul@company.com,Team Lunch,10:18,0
+cfo@company.com,hr@company.com,Invoice Attached,09:25,0
+arjun@company.com,sales@company.com,Project Update,15:05,0
+john@company.com,sneha@company.com,Leave Request,12:36,0
+coo_fake@gmail.com,ceo@company.com,Security Alert - Action Required,03:57,1
+coo@company.com,coo@company.com,Project Update,15:06,0
+sales@company.com,coo@company.com,Meeting Tomorrow,10:59,0
+newsletter@news.com,support@company.com,Team Lunch,12:19,0
+finance@company.com,arjun@company.com,Invoice Attached,16:56,0
+rahul@company.com,it@company.com,Team Lunch,10:05,0
+john@company.com,sneha@company.com,Invoice Attached,14:35,0
+partner@business.com,priya@company.com,Weekly Report,17:10,0
+admin-fake@hotmail.com,ceo@company.com,Click This Link To Verify Your Account,02:47,1
+support@company.com,cfo@company.com,Holiday Schedule,17:45,0
+finance@company.com,john@company.com,New Policy Update,12:26,0
+newsletter@news.com,support@company.com,Holiday Schedule,16:28,0
+client@gmail.com,coo@company.com,Weekly Report,09:35,0
+partner@business.com,support@company.com,Weekly Report,14:01,0
+cfo@company.com,it@company.com,Weekly Report,09:35,0
+partner@business.com,priya@company.com,Performance Review,16:56,0
+newsletter@news.com,sales@company.com,Performance Review,18:33,0
+cfo@company.com,support@company.com,Project Update,17:11,0
+sales@company.com,sales@company.com,Client Feedback,15:13,0
+sales@company.com,ceo@company.com,Project Update,13:57,0
+john@company.com,it@company.com,Meeting Tomorrow,11:55,0
+it@company.com,it@company.com,Training Session,13:18,0
+sales@company.com,manager@company.com,Weekly Report,13:29,0
+manager@company.com,sneha@company.com,Leave Request,14:49,0
+john@company.com,arjun@company.com,Project Update,09:29,0
+ceo@company.com,hr@company.com,Invoice Attached,12:49,0
+rahul@company.com,cfo@company.com,New Policy Update,16:15,0
+support@company-helpdesk.com,admin@company.com,Urgent: Transfer Money Immediately,00:42,1
+finance@company.com,hr@company.com,Invoice Attached,10:15,0
+ceo_fake@outlook.com,ceo@company.com,Urgent: Transfer Money Immediately,22:24,1
+noreply@amazon.com,admin@company.com,Team Lunch,10:27,0
+hr@company.com,ceo@company.com,Leave Request,15:40,0
+rahul@company.com,sneha@company.com,Client Feedback,15:15,0
+manager@company.com,priya@company.com,Client Feedback,16:05,0
+ceo@company.com,finance@company.com,Training Session,13:53,0
+admin-fake@hotmail.com,cfo@company.com,Urgent: Approve Payment,01:01,1
+cfo@company.com,finance@company.com,Leave Request,17:17,0
+support@company-helpdesk.com,ceo@company.com,Confidential: Wire Transfer Needed,00:34,1
+sneha@company.com,rahul@company.com,Budget Discussion,12:17,0
+admin@company.com,manager@company.com,Project Update,18:15,0
+support@company-helpdesk.com,hr@company.com,Urgent: Transfer Money Immediately,02:00,1
+ceo@company.com,sneha@company.com,Budget Discussion,13:13,0
+finance@company.com,it@company.com,Project Update,18:42,0
+support@company-helpdesk.com,admin@company.com,Verify Your Login Immediately,01:39,1
+sneha@company.com,rahul@company.com,Team Lunch,10:29,0
+john@company.com,rahul@company.com,Performance Review,10:00,0
+cfo@company.com,finance@company.com,Meeting Tomorrow,10:01,0
+partner@business.com,priya@company.com,Meeting Tomorrow,13:24,0
+ceo@company-secure.com,finance@company.com,Urgent: Approve Payment,03:12,1
+hr@company.com,priya@company.com,New Policy Update,11:12,0
+cfo_fake@yahoo.com,cfo@company.com,Urgent Salary Transfer - Confidential,03:46,1
+cfo@company.com,sales@company.com,Meeting Tomorrow,10:59,0
+hr_fake@outlook.com,hr@company.com,Confidential: Wire Transfer Needed,22:35,1
+hr_fake@outlook.com,ceo@company.com,Security Alert - Action Required,03:47,1
+support@company-helpdesk.com,admin@company.com,Password Expired - Reset Now,01:28,1
+admin@company.com,sneha@company.com,Weekly Report,11:56,0
+partner@business.com,john@company.com,Weekly Report,15:32,0
+cfo@company.com,cfo@company.com,Leave Request,11:35,0
+cfo_fake@yahoo.com,ceo@company.com,Urgent: Approve Payment,01:53,1
+partner@business.com,manager@company.com,Leave Request,12:29,0
+sneha@company.com,priya@company.com,Project Update,14:27,0
+ceo@company-secure.com,admin@company.com,Urgent: Approve Payment,23:03,1
+hr@company.com,hr@company.com,Weekly Report,12:50,0
+rahul@company.com,it@company.com,Performance Review,14:50,0
+rahul@company.com,sneha@company.com,Budget Discussion,14:06,0
+admin@company.com,admin@company.com,Client Feedback,11:14,0
+admin@company.com,sales@company.com,Team Lunch,13:24,0
+admin@company.com,finance@company.com,Budget Discussion,10:41,0
+arjun@company.com,manager@company.com,Holiday Schedule,16:13,0
+coo_fake@gmail.com,ceo@company.com,Urgent: Transfer Money Immediately,23:03,1
+cfo_fake@yahoo.com,ceo@company.com,Urgent: Transfer Money Immediately,00:09,1
+arjun@company.com,admin@company.com,Leave Request,14:35,0
+ceo@company-secure.com,cfo@company.com,Security Alert - Action Required,03:30,1
+support@company.com,admin@company.com,Project Update,10:15,0
+ceo@company-secure.com,admin@company.com,Urgent: Gift Cards Required,23:05,1
+cfo@company.com,ceo@company.com,Weekly Report,15:23,0
+admin@company.com,cfo@company.com,Performance Review,16:30,0
+it@company.com,priya@company.com,Holiday Schedule,16:16,0
+sales@company.com,admin@company.com,Weekly Report,15:12,0
+cfo@company.com,manager@company.com,New Policy Update,16:05,0
+partner@business.com,finance@company.com,Project Update,11:16,0
+coo@company.com,hr@company.com,Project Update,09:55,0
+support@company.com,rahul@company.com,Leave Request,18:51,0
+rahul@company.com,sneha@company.com,Client Feedback,15:23,0
+sneha@company.com,sales@company.com,Project Update,10:30,0
+cfo_fake@yahoo.com,hr@company.com,Password Expired - Reset Now,02:26,1
+ceo@company-secure.com,finance@company.com,Urgent: Gift Cards Required,02:30,1
+coo_fake@gmail.com,hr@company.com,Your Account Will Be Blocked,02:10,1
+support@company.com,priya@company.com,Invoice Attached,09:53,0
+ceo@company-secure.com,hr@company.com,Urgent: Transfer Money Immediately,00:21,1
+finance@company.com,manager@company.com,New Policy Update,12:32,0
+hr@company.com,admin@company.com,Training Session,16:20,0
+john@company.com,cfo@company.com,Holiday Schedule,12:22,0
+cfo_fake@yahoo.com,finance@company.com,Urgent: Transfer Money Immediately,01:17,1
+sneha@company.com,rahul@company.com,Performance Review,18:04,0
+hr_fake@outlook.com,ceo@company.com,Urgent: Gift Cards Required,03:44,1
+rahul@company.com,sales@company.com,Holiday Schedule,17:17,0
+finance@company.com,priya@company.com,Budget Discussion,09:05,0
+support@company.com,cfo@company.com,Invoice Attached,10:41,0
+partner@business.com,ceo@company.com,Meeting Tomorrow,09:37,0
+hr_fake@outlook.com,admin@company.com,Verify Your Login Immediately,22:22,1
+cfo@company.com,sales@company.com,Training Session,14:03,0
+it-support-fake@gmail.com,admin@company.com,Urgent: Transfer Money Immediately,01:53,1
+sneha@company.com,manager@company.com,Meeting Tomorrow,18:56,0
+manager@company.com,admin@company.com,Client Feedback,15:24,0
+support@company-helpdesk.com,hr@company.com,Verify Your Login Immediately,03:35,1
+coo@company.com,finance@company.com,Leave Request,17:18,0
+newsletter@news.com,sales@company.com,Budget Discussion,10:26,0
+arjun@company.com,john@company.com,Budget Discussion,14:54,0
+sneha@company.com,admin@company.com,Client Feedback,16:26,0
+admin@company.com,hr@company.com,Team Lunch,11:23,0
+rahul@company.com,cfo@company.com,Weekly Report,11:53,0
+finance@company.com,sales@company.com,Leave Request,17:20,0
+cfo@company.com,sneha@company.com,Leave Request,13:14,0
+it-support-fake@gmail.com,hr@company.com,Click This Link To Verify Your Account,03:54,1
+rahul@company.com,sneha@company.com,Team Lunch,11:18,0
+sneha@company.com,it@company.com,Budget Discussion,12:28,0
+partner@business.com,arjun@company.com,New Policy Update,17:58,0
+hr@company.com,admin@company.com,Team Lunch,13:37,0
+admin-fake@hotmail.com,cfo@company.com,Security Alert - Action Required,00:21,1
+noreply@amazon.com,cfo@company.com,Leave Request,09:36,0
+it@company.com,manager@company.com,Budget Discussion,16:30,0
+client@gmail.com,sales@company.com,Client Feedback,10:17,0
+finance@company.com,cfo@company.com,Meeting Tomorrow,13:58,0
+sales@company.com,sneha@company.com,Meeting Tomorrow,12:37,0
+support@company-helpdesk.com,finance@company.com,Security Alert - Action Required,03:33,1
+rahul@company.com,finance@company.com,Performance Review,13:53,0
+vendor@supplier.com,coo@company.com,Performance Review,17:23,0
+admin@company.com,finance@company.com,Holiday Schedule,12:23,0
+coo_fake@gmail.com,cfo@company.com,Password Expired - Reset Now,23:22,1
+support@company.com,priya@company.com,Client Feedback,12:29,0
+hr_fake@outlook.com,finance@company.com,Verify Your Login Immediately,23:51,1
+cfo_fake@yahoo.com,ceo@company.com,Urgent Salary Transfer - Confidential,23:54,1
+sneha@company.com,coo@company.com,Holiday Schedule,18:11,0
+arjun@company.com,arjun@company.com,Invoice Attached,11:37,0
+hr@company.com,john@company.com,Weekly Report,16:59,0
+sneha@company.com,finance@company.com,Budget Discussion,09:04,0
+priya@company.com,it@company.com,Training Session,11:15,0
+ceo@company.com,john@company.com,Leave Request,13:35,0
+sales@company.com,finance@company.com,Invoice Attached,16:09,0
+john@company.com,rahul@company.com,Weekly Report,13:10,0
+vendor@supplier.com,finance@company.com,Meeting Tomorrow,10:43,0
+priya@company.com,cfo@company.com,Invoice Attached,12:59,0
+hr@company.com,arjun@company.com,Weekly Report,16:29,0
+ceo@company.com,hr@company.com,Leave Request,10:47,0
+hr_fake@outlook.com,admin@company.com,Urgent: Transfer Money Immediately,23:52,1
+hr@company.com,manager@company.com,Leave Request,10:21,0
+client@gmail.com,sales@company.com,Performance Review,17:21,0
+coo_fake@gmail.com,ceo@company.com,Urgent Salary Transfer - Confidential,00:31,1
+manager@company.com,rahul@company.com,Invoice Attached,14:18,0
+it-support-fake@gmail.com,ceo@company.com,Urgent: Approve Payment,01:06,1
+vendor@supplier.com,it@company.com,Leave Request,14:15,0
+ceo@company.com,support@company.com,Weekly Report,12:08,0
+coo_fake@gmail.com,ceo@company.com,Password Expired - Reset Now,23:18,1
+ceo@company-secure.com,finance@company.com,Urgent: Approve Payment,22:40,1
+john@company.com,support@company.com,Performance Review,18:25,0
+hr@company.com,sales@company.com,New Policy Update,12:57,0
+priya@company.com,ceo@company.com,Holiday Schedule,11:12,0
+sales@company.com,john@company.com,Training Session,11:40,0
+support@company-helpdesk.com,ceo@company.com,Password Expired - Reset Now,01:58,1
+finance@company.com,coo@company.com,New Policy Update,18:00,0
+partner@business.com,ceo@company.com,Budget Discussion,13:01,0
+priya@company.com,cfo@company.com,Training Session,13:46,0
+ceo@company-secure.com,admin@company.com,Urgent: Approve Payment,23:51,1
+sneha@company.com,admin@company.com,Training Session,09:43,0
+admin-fake@hotmail.com,finance@company.com,Urgent: Transfer Money Immediately,23:17,1
+partner@business.com,coo@company.com,Meeting Tomorrow,09:05,0
+support@company.com,finance@company.com,Meeting Tomorrow,17:37,0
+rahul@company.com,finance@company.com,Invoice Attached,18:55,0
+it-support-fake@gmail.com,hr@company.com,Urgent Salary Transfer - Confidential,00:19,1
+hr@company.com,ceo@company.com,Budget Discussion,15:39,0
+coo@company.com,admin@company.com,Project Update,14:45,0
+cfo_fake@yahoo.com,admin@company.com,Urgent Salary Transfer - Confidential,03:10,1
+partner@business.com,it@company.com,Training Session,13:39,0
+priya@company.com,ceo@company.com,Client Feedback,18:58,0
+hr@company.com,sneha@company.com,Budget Discussion,13:53,0
+sneha@company.com,cfo@company.com,Holiday Schedule,09:46,0
+cfo@company.com,manager@company.com,Project Update,10:28,0
+cfo_fake@yahoo.com,cfo@company.com,Urgent: Transfer Money Immediately,03:47,1
+coo@company.com,arjun@company.com,Holiday Schedule,13:44,0
+hr@company.com,cfo@company.com,Invoice Attached,12:11,0
+manager@company.com,hr@company.com,New Policy Update,18:01,0
+arjun@company.com,coo@company.com,Team Lunch,13:20,0
+support@company.com,priya@company.com,Project Update,13:23,0
+admin-fake@hotmail.com,admin@company.com,Password Expired - Reset Now,01:21,1
+it@company.com,finance@company.com,Training Session,13:58,0
+cfo@company.com,finance@company.com,New Policy Update,18:21,0
+finance@company.com,it@company.com,Budget Discussion,10:28,0
+sneha@company.com,sneha@company.com,Invoice Attached,09:00,0
+admin@company.com,john@company.com,Project Update,14:49,0
+rahul@company.com,manager@company.com,Budget Discussion,10:31,0
+finance@company.com,manager@company.com,Weekly Report,09:19,0
+cfo_fake@yahoo.com,finance@company.com,Click This Link To Verify Your Account,02:38,1
+it-support-fake@gmail.com,finance@company.com,Verify Your Login Immediately,03:22,1
+support@company-helpdesk.com,hr@company.com,Your Account Will Be Blocked,22:11,1
+priya@company.com,sneha@company.com,Meeting Tomorrow,14:17,0
+coo@company.com,manager@company.com,Meeting Tomorrow,16:58,0
+priya@company.com,coo@company.com,Client Feedback,10:03,0
+coo_fake@gmail.com,admin@company.com,Urgent: Approve Payment,03:38,1
+support@company-helpdesk.com,ceo@company.com,Password Expired - Reset Now,00:00,1
+admin@company.com,admin@company.com,Client Feedback,13:51,0
+john@company.com,support@company.com,Training Session,11:07,0
+finance@company.com,hr@company.com,Client Feedback,17:25,0
+priya@company.com,priya@company.com,Team Lunch,15:38,0
+it@company.com,cfo@company.com,Budget Discussion,17:26,0
+john@company.com,rahul@company.com,Holiday Schedule,12:14,0
+cfo_fake@yahoo.com,admin@company.com,Password Expired - Reset Now,01:41,1
+hr_fake@outlook.com,finance@company.com,Urgent: Gift Cards Required,23:00,1
+finance@company.com,sales@company.com,Training Session,18:33,0
+sneha@company.com,sales@company.com,Meeting Tomorrow,14:44,0
+sneha@company.com,coo@company.com,Invoice Attached,12:19,0
+coo@company.com,priya@company.com,Client Feedback,18:15,0
+john@company.com,rahul@company.com,Holiday Schedule,18:52,0
+ceo_fake@outlook.com,finance@company.com,Urgent: Gift Cards Required,01:46,1
+hr@company.com,arjun@company.com,Budget Discussion,09:19,0
+vendor@supplier.com,admin@company.com,Holiday Schedule,11:32,0
+priya@company.com,support@company.com,Invoice Attached,09:46,0
+ceo@company.com,coo@company.com,Leave Request,18:37,0
+finance@company.com,manager@company.com,Training Session,11:47,0
+coo@company.com,sneha@company.com,Team Lunch,18:35,0
+support@company-helpdesk.com,finance@company.com,Urgent Salary Transfer - Confidential,02:24,1
+hr@company.com,arjun@company.com,New Policy Update,09:14,0
+support@company-helpdesk.com,finance@company.com,Urgent Salary Transfer - Confidential,00:14,1
+ceo@company.com,arjun@company.com,Holiday Schedule,13:43,0
+support@company.com,admin@company.com,New Policy Update,18:27,0
+it@company.com,finance@company.com,New Policy Update,09:35,0
+vendor@supplier.com,support@company.com,Training Session,15:18,0
+hr@company.com,sales@company.com,New Policy Update,17:02,0
+admin@company.com,admin@company.com,Project Update,13:28,0
+finance@company.com,coo@company.com,Holiday Schedule,13:21,0
+coo_fake@gmail.com,cfo@company.com,Urgent: Transfer Money Immediately,00:25,1
+hr_fake@outlook.com,ceo@company.com,Urgent: Approve Payment,00:32,1
+hr_fake@outlook.com,cfo@company.com,Urgent: Gift Cards Required,02:11,1
+john@company.com,finance@company.com,Holiday Schedule,17:33,0
+priya@company.com,rahul@company.com,Team Lunch,17:23,0
+noreply@amazon.com,rahul@company.com,Training Session,16:02,0
+support@company.com,it@company.com,Training Session,13:37,0
+ceo_fake@outlook.com,hr@company.com,Urgent Salary Transfer - Confidential,23:58,1
+rahul@company.com,priya@company.com,Training Session,16:33,0
+sales@company.com,cfo@company.com,Leave Request,14:06,0
+john@company.com,sneha@company.com,Leave Request,10:17,0
+support@company.com,hr@company.com,Training Session,18:20,0
+newsletter@news.com,ceo@company.com,Meeting Tomorrow,10:02,0
+client@gmail.com,hr@company.com,Invoice Attached,17:19,0
+priya@company.com,priya@company.com,Project Update,17:34,0
+ceo@company-secure.com,cfo@company.com,Verify Your Login Immediately,00:24,1
+support@company-helpdesk.com,finance@company.com,Verify Your Login Immediately,23:20,1
+noreply@amazon.com,cfo@company.com,Budget Discussion,10:11,0
+ceo@company.com,john@company.com,New Policy Update,17:26,0
+cfo_fake@yahoo.com,finance@company.com,Click This Link To Verify Your Account,22:46,1
+john@company.com,hr@company.com,Performance Review,18:53,0
+rahul@company.com,rahul@company.com,Training Session,11:50,0
+rahul@company.com,admin@company.com,Performance Review,15:05,0
+priya@company.com,finance@company.com,Performance Review,10:23,0
+support@company.com,cfo@company.com,Performance Review,11:41,0
+priya@company.com,sales@company.com,New Policy Update,10:20,0
+john@company.com,hr@company.com,Weekly Report,16:32,0
+coo@company.com,priya@company.com,Team Lunch,17:24,0
+finance@company.com,arjun@company.com,Team Lunch,13:41,0
+john@company.com,manager@company.com,Client Feedback,10:19,0
+sneha@company.com,coo@company.com,Leave Request,10:29,0
+arjun@company.com,sales@company.com,Training Session,15:35,0
+hr@company.com,rahul@company.com,Client Feedback,09:22,0
+client@gmail.com,hr@company.com,Team Lunch,17:23,0
+support@company.com,hr@company.com,Invoice Attached,11:45,0
+ceo_fake@outlook.com,cfo@company.com,Urgent: Transfer Money Immediately,01:59,1
+manager@company.com,cfo@company.com,Client Feedback,15:52,0
+support@company.com,sales@company.com,New Policy Update,09:28,0
+hr@company.com,support@company.com,Budget Discussion,17:24,0
+arjun@company.com,sneha@company.com,Leave Request,10:57,0
+partner@business.com,ceo@company.com,Client Feedback,18:42,0
+arjun@company.com,ceo@company.com,Meeting Tomorrow,14:52,0
+support@company.com,priya@company.com,Team Lunch,18:38,0
+admin@company.com,john@company.com,Project Update,09:37,0
+sneha@company.com,rahul@company.com,Performance Review,10:28,0
+hr@company.com,ceo@company.com,Training Session,13:15,0
+sneha@company.com,coo@company.com,Invoice Attached,18:31,0
+hr@company.com,coo@company.com,Team Lunch,14:56,0
+vendor@supplier.com,it@company.com,Performance Review,11:19,0
+it-support-fake@gmail.com,ceo@company.com,Confidential: Wire Transfer Needed,23:54,1
+partner@business.com,manager@company.com,Training Session,12:53,0
+sneha@company.com,priya@company.com,Leave Request,15:32,0
+john@company.com,coo@company.com,Project Update,14:42,0
+support@company.com,ceo@company.com,Training Session,17:08,0
+manager@company.com,coo@company.com,Performance Review,15:21,0
+cfo@company.com,john@company.com,Project Update,16:02,0
+finance@company.com,sneha@company.com,Project Update,16:11,0
+admin@company.com,finance@company.com,Leave Request,14:41,0
+admin-fake@hotmail.com,ceo@company.com,Click This Link To Verify Your Account,00:24,1
+coo@company.com,sneha@company.com,Holiday Schedule,12:12,0
+ceo@company-secure.com,cfo@company.com,Urgent: Transfer Money Immediately,00:16,1
+admin@company.com,manager@company.com,Invoice Attached,18:27,0
+rahul@company.com,hr@company.com,New Policy Update,12:37,0
+coo_fake@gmail.com,cfo@company.com,Your Account Will Be Blocked,22:11,1
+it@company.com,finance@company.com,Project Update,12:23,0
+hr@company.com,rahul@company.com,Training Session,10:54,0
+ceo@company.com,manager@company.com,Team Lunch,15:46,0
+coo@company.com,finance@company.com,Client Feedback,13:22,0
+it@company.com,rahul@company.com,Team Lunch,17:14,0
+rahul@company.com,ceo@company.com,Team Lunch,11:51,0
+hr@company.com,rahul@company.com,Weekly Report,13:06,0
+support@company.com,arjun@company.com,Invoice Attached,11:45,0
+admin@company.com,hr@company.com,Client Feedback,17:16,0
+arjun@company.com,cfo@company.com,Meeting Tomorrow,13:24,0
+admin@company.com,cfo@company.com,Project Update,09:18,0
+admin@company.com,finance@company.com,Budget Discussion,18:23,0
+cfo@company.com,manager@company.com,Performance Review,18:29,0
+ceo_fake@outlook.com,hr@company.com,Click This Link To Verify Your Account,01:52,1
+rahul@company.com,finance@company.com,New Policy Update,17:31,0
+partner@business.com,sales@company.com,New Policy Update,17:01,0
+hr_fake@outlook.com,finance@company.com,Verify Your Login Immediately,02:57,1
+manager@company.com,priya@company.com,Holiday Schedule,13:46,0
+cfo@company.com,hr@company.com,Performance Review,10:46,0
+coo@company.com,rahul@company.com,Meeting Tomorrow,12:12,0
+sales@company.com,ceo@company.com,Meeting Tomorrow,17:18,0
+ceo@company.com,rahul@company.com,Weekly Report,15:21,0
+admin@company.com,rahul@company.com,New Policy Update,09:25,0
+sneha@company.com,arjun@company.com,Training Session,09:45,0
+hr@company.com,arjun@company.com,Project Update,17:09,0
+cfo_fake@yahoo.com,finance@company.com,Your Account Will Be Blocked,22:41,1
+coo_fake@gmail.com,finance@company.com,Urgent: Transfer Money Immediately,23:28,1
+arjun@company.com,john@company.com,Invoice Attached,16:16,0
+newsletter@news.com,ceo@company.com,Client Feedback,15:25,0
+hr_fake@outlook.com,admin@company.com,Confidential: Wire Transfer Needed,02:59,1
+priya@company.com,manager@company.com,Weekly Report,12:33,0
+sales@company.com,admin@company.com,New Policy Update,15:29,0
+coo_fake@gmail.com,finance@company.com,Security Alert - Action Required,22:31,1
+support@company.com,support@company.com,Client Feedback,10:59,0
+it@company.com,sneha@company.com,Holiday Schedule,11:39,0
+it-support-fake@gmail.com,finance@company.com,Your Account Will Be Blocked,23:45,1
+ceo@company-secure.com,ceo@company.com,Urgent Salary Transfer - Confidential,03:37,1
+cfo@company.com,cfo@company.com,Meeting Tomorrow,15:28,0
+priya@company.com,admin@company.com,New Policy Update,16:07,0
+ceo@company.com,manager@company.com,Leave Request,11:56,0
+manager@company.com,sales@company.com,Holiday Schedule,11:42,0
+manager@company.com,arjun@company.com,Training Session,18:30,0
+manager@company.com,sneha@company.com,Performance Review,09:10,0
+support@company.com,finance@company.com,Holiday Schedule,18:45,0
+ceo@company.com,admin@company.com,Budget Discussion,17:18,0
+ceo@company-secure.com,ceo@company.com,Verify Your Login Immediately,22:05,1
+admin-fake@hotmail.com,ceo@company.com,Urgent: Approve Payment,01:48,1
+sales@company.com,priya@company.com,Client Feedback,15:57,0
+support@company.com,sales@company.com,New Policy Update,11:20,0
+coo@company.com,manager@company.com,Holiday Schedule,12:34,0
+partner@business.com,cfo@company.com,Team Lunch,10:11,0
+john@company.com,sneha@company.com,Client Feedback,15:51,0
+coo@company.com,ceo@company.com,Project Update,16:01,0
+it-support-fake@gmail.com,cfo@company.com,Urgent: Transfer Money Immediately,00:52,1
+arjun@company.com,john@company.com,Invoice Attached,13:37,0
+hr@company.com,hr@company.com,Leave Request,12:34,0
+sneha@company.com,sales@company.com,Team Lunch,10:25,0
+sales@company.com,it@company.com,Holiday Schedule,17:51,0
+hr_fake@outlook.com,ceo@company.com,Confidential: Wire Transfer Needed,02:10,1
+cfo_fake@yahoo.com,finance@company.com,Security Alert - Action Required,03:39,1
+sneha@company.com,coo@company.com,Weekly Report,09:02,0
+coo_fake@gmail.com,finance@company.com,Urgent: Approve Payment,00:20,1
+finance@company.com,arjun@company.com,Performance Review,18:43,0
+finance@company.com,priya@company.com,Weekly Report,12:09,0
+admin-fake@hotmail.com,cfo@company.com,Your Account Will Be Blocked,01:28,1
+cfo@company.com,sales@company.com,Holiday Schedule,17:45,0
+john@company.com,priya@company.com,Team Lunch,15:08,0
+admin@company.com,cfo@company.com,Holiday Schedule,15:17,0
+partner@business.com,support@company.com,Client Feedback,13:49,0
+admin@company.com,finance@company.com,Invoice Attached,12:44,0
+admin@company.com,admin@company.com,New Policy Update,14:16,0
+coo@company.com,sneha@company.com,Project Update,17:09,0
+sneha@company.com,cfo@company.com,Leave Request,18:08,0
+priya@company.com,arjun@company.com,Meeting Tomorrow,14:13,0
+client@gmail.com,sales@company.com,New Policy Update,11:03,0
+priya@company.com,manager@company.com,Holiday Schedule,18:44,0
+arjun@company.com,coo@company.com,Budget Discussion,12:41,0
+arjun@company.com,john@company.com,Meeting Tomorrow,09:30,0
+john@company.com,arjun@company.com,Client Feedback,11:38,0
+partner@business.com,manager@company.com,Team Lunch,11:42,0
+manager@company.com,support@company.com,Team Lunch,09:03,0
+it@company.com,coo@company.com,Budget Discussion,09:08,0
+manager@company.com,priya@company.com,Project Update,09:42,0
+support@company.com,support@company.com,Client Feedback,09:39,0
+sales@company.com,ceo@company.com,Budget Discussion,16:55,0
+admin-fake@hotmail.com,hr@company.com,Urgent: Transfer Money Immediately,22:31,1
+support@company.com,admin@company.com,Project Update,14:16,0
+client@gmail.com,priya@company.com,Performance Review,15:42,0
+coo@company.com,sneha@company.com,Project Update,09:48,0
+it-support-fake@gmail.com,admin@company.com,Your Account Will Be Blocked,22:47,1
+priya@company.com,it@company.com,Leave Request,16:07,0
+it@company.com,john@company.com,Budget Discussion,15:35,0
+rahul@company.com,admin@company.com,Client Feedback,12:44,0
+admin@company.com,john@company.com,Budget Discussion,14:10,0
+arjun@company.com,it@company.com,Weekly Report,09:16,0
+rahul@company.com,sales@company.com,New Policy Update,16:26,0
+admin@company.com,finance@company.com,Meeting Tomorrow,16:16,0
+ceo@company.com,admin@company.com,Training Session,11:05,0
+admin-fake@hotmail.com,cfo@company.com,Urgent: Approve Payment,01:29,1
+partner@business.com,it@company.com,Weekly Report,16:44,0
+ceo@company.com,coo@company.com,Invoice Attached,12:25,0
+priya@company.com,hr@company.com,Budget Discussion,12:39,0
+noreply@amazon.com,ceo@company.com,Budget Discussion,15:48,0
+it-support-fake@gmail.com,hr@company.com,Urgent: Gift Cards Required,01:18,1
+it@company.com,rahul@company.com,Holiday Schedule,18:47,0
+cfo@company.com,it@company.com,Leave Request,09:20,0
+rahul@company.com,support@company.com,Meeting Tomorrow,18:09,0
+sales@company.com,finance@company.com,Client Feedback,12:45,0
+newsletter@news.com,hr@company.com,Performance Review,16:25,0
+john@company.com,ceo@company.com,Budget Discussion,13:50,0
+hr_fake@outlook.com,ceo@company.com,Urgent Salary Transfer - Confidential,23:02,1
+rahul@company.com,it@company.com,Invoice Attached,09:22,0
+manager@company.com,manager@company.com,Budget Discussion,15:43,0
+admin@company.com,cfo@company.com,Budget Discussion,09:57,0
+vendor@supplier.com,manager@company.com,Project Update,13:49,0
+arjun@company.com,john@company.com,Invoice Attached,09:25,0
+support@company.com,admin@company.com,Client Feedback,16:18,0
+rahul@company.com,it@company.com,New Policy Update,11:01,0
+ceo@company.com,john@company.com,Leave Request,15:21,0
+cfo_fake@yahoo.com,ceo@company.com,Your Account Will Be Blocked,23:39,1
+it@company.com,rahul@company.com,Training Session,10:24,0
+newsletter@news.com,john@company.com,Client Feedback,14:55,0
+coo_fake@gmail.com,cfo@company.com,Urgent: Transfer Money Immediately,23:17,1
+ceo_fake@outlook.com,admin@company.com,Verify Your Login Immediately,01:44,1
+ceo@company-secure.com,cfo@company.com,Confidential: Wire Transfer Needed,22:56,1
+ceo@company.com,finance@company.com,Holiday Schedule,14:48,0
+newsletter@news.com,sneha@company.com,Budget Discussion,17:21,0
+partner@business.com,arjun@company.com,Leave Request,18:33,0
+vendor@supplier.com,manager@company.com,New Policy Update,14:01,0
+partner@business.com,finance@company.com,Client Feedback,14:36,0
+coo@company.com,it@company.com,Invoice Attached,17:25,0
+ceo@company.com,rahul@company.com,Meeting Tomorrow,13:29,0
+hr@company.com,sales@company.com,Meeting Tomorrow,10:45,0
+admin@company.com,hr@company.com,Project Update,14:01,0
+finance@company.com,coo@company.com,Training Session,14:14,0
+sales@company.com,hr@company.com,Project Update,12:20,0
+partner@business.com,priya@company.com,Meeting Tomorrow,11:26,0
+admin-fake@hotmail.com,admin@company.com,Security Alert - Action Required,03:18,1
+noreply@amazon.com,rahul@company.com,Client Feedback,15:49,0
+it-support-fake@gmail.com,finance@company.com,Urgent: Transfer Money Immediately,01:57,1
+manager@company.com,it@company.com,Performance Review,10:42,0
+support@company.com,ceo@company.com,Team Lunch,16:51,0
+newsletter@news.com,john@company.com,Weekly Report,11:51,0
+arjun@company.com,coo@company.com,Training Session,09:10,0
+hr@company.com,ceo@company.com,Training Session,11:31,0
+ceo_fake@outlook.com,finance@company.com,Verify Your Login Immediately,01:41,1
+it-support-fake@gmail.com,ceo@company.com,Confidential: Wire Transfer Needed,23:24,1
+newsletter@news.com,finance@company.com,New Policy Update,10:08,0
+client@gmail.com,coo@company.com,Performance Review,16:04,0
+support@company.com,hr@company.com,Meeting Tomorrow,12:56,0
+ceo_fake@outlook.com,cfo@company.com,Urgent: Approve Payment,03:39,1
+cfo_fake@yahoo.com,hr@company.com,Password Expired - Reset Now,03:20,1
+hr_fake@outlook.com,finance@company.com,Confidential: Wire Transfer Needed,01:29,1
+finance@company.com,support@company.com,Budget Discussion,13:40,0
+sneha@company.com,admin@company.com,Holiday Schedule,18:34,0
+hr_fake@outlook.com,finance@company.com,Your Account Will Be Blocked,02:53,1
+hr_fake@outlook.com,hr@company.com,Urgent: Transfer Money Immediately,23:01,1
+cfo@company.com,cfo@company.com,Leave Request,15:54,0
+john@company.com,ceo@company.com,Training Session,09:15,0
+client@gmail.com,admin@company.com,Client Feedback,16:43,0
+arjun@company.com,john@company.com,Team Lunch,11:23,0
+cfo@company.com,sneha@company.com,Team Lunch,18:27,0
+coo_fake@gmail.com,admin@company.com,Click This Link To Verify Your Account,22:52,1
+rahul@company.com,hr@company.com,Performance Review,09:20,0
+hr@company.com,finance@company.com,Project Update,17:48,0
+admin-fake@hotmail.com,admin@company.com,Urgent: Transfer Money Immediately,00:47,1
+client@gmail.com,manager@company.com,Budget Discussion,16:09,0
+ceo@company.com,it@company.com,Invoice Attached,11:13,0
+client@gmail.com,manager@company.com,Holiday Schedule,16:10,0
+ceo_fake@outlook.com,hr@company.com,Urgent: Transfer Money Immediately,23:03,1
+arjun@company.com,admin@company.com,Meeting Tomorrow,09:23,0
+arjun@company.com,john@company.com,New Policy Update,14:08,0
+sneha@company.com,sales@company.com,New Policy Update,11:24,0
+ceo_fake@outlook.com,ceo@company.com,Verify Your Login Immediately,23:16,1
+client@gmail.com,finance@company.com,Performance Review,17:02,0
+noreply@amazon.com,admin@company.com,New Policy Update,17:59,0
+sales@company.com,sneha@company.com,Project Update,13:22,0
+support@company.com,arjun@company.com,Training Session,12:25,0
+noreply@amazon.com,support@company.com,Project Update,17:13,0
+client@gmail.com,support@company.com,Team Lunch,15:17,0
+coo@company.com,priya@company.com,Budget Discussion,17:19,0
+ceo@company-secure.com,admin@company.com,Your Account Will Be Blocked,02:33,1
+support@company.com,cfo@company.com,Weekly Report,14:59,0
+sales@company.com,support@company.com,New Policy Update,16:29,0
+john@company.com,hr@company.com,Budget Discussion,13:32,0
+cfo@company.com,arjun@company.com,Performance Review,10:29,0
+john@company.com,support@company.com,Weekly Report,14:55,0
+sales@company.com,rahul@company.com,Budget Discussion,18:42,0
+rahul@company.com,finance@company.com,Leave Request,10:54,0
+it@company.com,coo@company.com,Client Feedback,15:39,0
+coo@company.com,finance@company.com,Training Session,10:22,0
+arjun@company.com,john@company.com,New Policy Update,17:38,0
+ceo@company-secure.com,hr@company.com,Urgent: Gift Cards Required,03:03,1
+admin@company.com,ceo@company.com,Budget Discussion,10:29,0
+ceo_fake@outlook.com,cfo@company.com,Security Alert - Action Required,03:53,1
+manager@company.com,support@company.com,Weekly Report,15:59,0
+hr@company.com,admin@company.com,Performance Review,15:57,0
+hr@company.com,admin@company.com,Project Update,16:08,0
+ceo@company.com,support@company.com,Client Feedback,16:10,0
+newsletter@news.com,cfo@company.com,Holiday Schedule,14:57,0
+rahul@company.com,ceo@company.com,Performance Review,13:59,0
+support@company-helpdesk.com,admin@company.com,Confidential: Wire Transfer Needed,22:59,1
+ceo_fake@outlook.com,admin@company.com,Urgent: Transfer Money Immediately,22:06,1
+priya@company.com,sales@company.com,Project Update,17:54,0
+finance@company.com,support@company.com,Meeting Tomorrow,14:13,0
+client@gmail.com,hr@company.com,Training Session,18:36,0
+john@company.com,coo@company.com,Team Lunch,10:35,0
+sneha@company.com,priya@company.com,Team Lunch,18:16,0
+admin-fake@hotmail.com,cfo@company.com,Password Expired - Reset Now,22:39,1
+hr_fake@outlook.com,ceo@company.com,Security Alert - Action Required,00:09,1
+sneha@company.com,finance@company.com,New Policy Update,10:16,0
+arjun@company.com,arjun@company.com,Training Session,13:41,0
+support@company.com,admin@company.com,Leave Request,15:19,0
+hr@company.com,rahul@company.com,Leave Request,12:51,0
+sneha@company.com,sneha@company.com,New Policy Update,18:39,0
+support@company.com,coo@company.com,Budget Discussion,10:39,0
+cfo_fake@yahoo.com,finance@company.com,Confidential: Wire Transfer Needed,22:38,1
+partner@business.com,manager@company.com,Project Update,17:41,0
+hr@company.com,coo@company.com,Performance Review,11:45,0
+admin-fake@hotmail.com,cfo@company.com,Urgent: Gift Cards Required,23:22,1
+hr@company.com,ceo@company.com,Performance Review,14:51,0
+rahul@company.com,cfo@company.com,Client Feedback,10:19,0
+cfo_fake@yahoo.com,finance@company.com,Urgent: Approve Payment,02:51,1
+hr@company.com,john@company.com,Holiday Schedule,13:49,0
+ceo@company.com,finance@company.com,Team Lunch,14:43,0
+hr@company.com,rahul@company.com,Team Lunch,15:56,0
+arjun@company.com,priya@company.com,Leave Request,16:51,0
+hr@company.com,ceo@company.com,Holiday Schedule,15:11,0
+partner@business.com,hr@company.com,Meeting Tomorrow,12:52,0
+coo_fake@gmail.com,cfo@company.com,Click This Link To Verify Your Account,02:47,1
+hr_fake@outlook.com,hr@company.com,Urgent Salary Transfer - Confidential,01:42,1
+cfo_fake@yahoo.com,admin@company.com,Your Account Will Be Blocked,03:14,1
+arjun@company.com,ceo@company.com,Training Session,14:39,0
+ceo@company.com,hr@company.com,Leave Request,10:06,0
+support@company.com,cfo@company.com,Training Session,12:30,0
+rahul@company.com,sneha@company.com,New Policy Update,11:08,0
+ceo@company.com,support@company.com,Invoice Attached,16:30,0
+rahul@company.com,finance@company.com,Meeting Tomorrow,18:55,0
+support@company-helpdesk.com,hr@company.com,Urgent Salary Transfer - Confidential,00:13,1
+cfo@company.com,support@company.com,Meeting Tomorrow,12:18,0
+it-support-fake@gmail.com,finance@company.com,Password Expired - Reset Now,03:15,1
+admin-fake@hotmail.com,finance@company.com,Urgent: Gift Cards Required,01:04,1
+sneha@company.com,sneha@company.com,Training Session,18:17,0
+arjun@company.com,coo@company.com,Project Update,14:38,0
+admin@company.com,priya@company.com,Project Update,10:17,0
+client@gmail.com,priya@company.com,Holiday Schedule,16:10,0
+john@company.com,finance@company.com,Project Update,18:23,0
+cfo@company.com,support@company.com,Budget Discussion,11:34,0
+arjun@company.com,priya@company.com,Client Feedback,15:30,0
+partner@business.com,sneha@company.com,Team Lunch,10:25,0
+sales@company.com,sneha@company.com,Weekly Report,13:58,0
+support@company.com,arjun@company.com,Client Feedback,18:05,0
+ceo_fake@outlook.com,admin@company.com,Confidential: Wire Transfer Needed,03:30,1
+finance@company.com,arjun@company.com,Invoice Attached,11:04,0
+hr@company.com,rahul@company.com,Performance Review,12:11,0
+admin@company.com,priya@company.com,Budget Discussion,16:38,0
+sales@company.com,coo@company.com,Weekly Report,10:11,0
+sneha@company.com,support@company.com,Client Feedback,18:14,0
+hr@company.com,support@company.com,New Policy Update,12:09,0
+ceo@company-secure.com,finance@company.com,Security Alert - Action Required,03:03,1
+hr@company.com,cfo@company.com,Project Update,18:46,0
+cfo@company.com,ceo@company.com,Invoice Attached,12:02,0
+sneha@company.com,manager@company.com,Holiday Schedule,10:40,0
+ceo_fake@outlook.com,ceo@company.com,Password Expired - Reset Now,03:02,1
+manager@company.com,rahul@company.com,Leave Request,18:55,0
+it-support-fake@gmail.com,hr@company.com,Security Alert - Action Required,23:53,1
+john@company.com,coo@company.com,New Policy Update,12:17,0
+cfo_fake@yahoo.com,hr@company.com,Urgent: Transfer Money Immediately,03:32,1
+rahul@company.com,it@company.com,Meeting Tomorrow,16:54,0
+ceo@company-secure.com,finance@company.com,Confidential: Wire Transfer Needed,02:44,1
+manager@company.com,finance@company.com,Leave Request,14:11,0
+priya@company.com,hr@company.com,Budget Discussion,13:44,0
+newsletter@news.com,priya@company.com,Invoice Attached,14:44,0
+hr@company.com,john@company.com,Performance Review,14:27,0
+hr_fake@outlook.com,hr@company.com,Password Expired - Reset Now,03:45,1
+admin-fake@hotmail.com,finance@company.com,Urgent: Gift Cards Required,22:36,1
+cfo@company.com,hr@company.com,Holiday Schedule,11:29,0
+coo_fake@gmail.com,admin@company.com,Security Alert - Action Required,22:19,1
+cfo@company.com,sales@company.com,Holiday Schedule,17:21,0
+hr@company.com,admin@company.com,New Policy Update,12:39,0
+coo@company.com,rahul@company.com,Leave Request,16:24,0
+it-support-fake@gmail.com,finance@company.com,Verify Your Login Immediately,00:21,1
+newsletter@news.com,it@company.com,Holiday Schedule,10:33,0
+coo@company.com,sneha@company.com,Project Update,11:40,0
+ceo_fake@outlook.com,hr@company.com,Verify Your Login Immediately,02:35,1
+finance@company.com,john@company.com,Invoice Attached,18:34,0
+ceo@company-secure.com,finance@company.com,Urgent: Gift Cards Required,03:00,1
+noreply@amazon.com,finance@company.com,Holiday Schedule,12:34,0
+john@company.com,john@company.com,Training Session,16:55,0
+admin@company.com,arjun@company.com,Client Feedback,10:05,0
+cfo_fake@yahoo.com,admin@company.com,Click This Link To Verify Your Account,22:52,1
+rahul@company.com,sales@company.com,Team Lunch,12:24,0
+john@company.com,sales@company.com,New Policy Update,17:31,0
+admin-fake@hotmail.com,admin@company.com,Confidential: Wire Transfer Needed,23:38,1
+ceo_fake@outlook.com,hr@company.com,Urgent: Approve Payment,23:09,1
+hr@company.com,sneha@company.com,Performance Review,11:30,0
+hr_fake@outlook.com,hr@company.com,Click This Link To Verify Your Account,00:27,1
+arjun@company.com,coo@company.com,Client Feedback,09:56,0
+it-support-fake@gmail.com,cfo@company.com,Urgent Salary Transfer - Confidential,01:08,1
+coo_fake@gmail.com,finance@company.com,Password Expired - Reset Now,02:31,1
+manager@company.com,rahul@company.com,Project Update,14:10,0
+support@company-helpdesk.com,hr@company.com,Click This Link To Verify Your Account,23:38,1
+coo_fake@gmail.com,ceo@company.com,Confidential: Wire Transfer Needed,23:31,1
+it@company.com,coo@company.com,Project Update,17:09,0
+hr_fake@outlook.com,ceo@company.com,Confidential: Wire Transfer Needed,02:18,1
+admin@company.com,rahul@company.com,Budget Discussion,16:28,0
+ceo@company-secure.com,finance@company.com,Password Expired - Reset Now,01:46,1
+finance@company.com,manager@company.com,Weekly Report,17:41,0
+cfo_fake@yahoo.com,finance@company.com,Urgent: Gift Cards Required,02:04,1
+admin-fake@hotmail.com,finance@company.com,Your Account Will Be Blocked,03:14,1
+ceo@company-secure.com,cfo@company.com,Urgent: Transfer Money Immediately,01:45,1
+manager@company.com,cfo@company.com,Meeting Tomorrow,09:15,0
+arjun@company.com,ceo@company.com,Training Session,11:26,0
+ceo@company.com,sneha@company.com,Training Session,10:46,0
+rahul@company.com,priya@company.com,Invoice Attached,17:08,0
+arjun@company.com,coo@company.com,Budget Discussion,14:42,0
+support@company.com,priya@company.com,Holiday Schedule,12:07,0
+admin-fake@hotmail.com,admin@company.com,Verify Your Login Immediately,01:46,1
+rahul@company.com,sneha@company.com,Team Lunch,18:54,0
+cfo_fake@yahoo.com,ceo@company.com,Urgent: Approve Payment,23:56,1
+arjun@company.com,sales@company.com,Leave Request,15:06,0
+vendor@supplier.com,manager@company.com,New Policy Update,16:57,0
+arjun@company.com,hr@company.com,Project Update,16:51,0
+sneha@company.com,it@company.com,Budget Discussion,16:45,0
+sneha@company.com,support@company.com,Weekly Report,17:18,0
+support@company-helpdesk.com,hr@company.com,Urgent Salary Transfer - Confidential,23:20,1
+coo@company.com,hr@company.com,New Policy Update,14:39,0
+finance@company.com,it@company.com,Project Update,12:19,0
+it-support-fake@gmail.com,ceo@company.com,Urgent Salary Transfer - Confidential,00:24,1
+it-support-fake@gmail.com,hr@company.com,Urgent Salary Transfer - Confidential,01:08,1
+cfo@company.com,manager@company.com,Project Update,14:54,0
+ceo_fake@outlook.com,admin@company.com,Confidential: Wire Transfer Needed,03:02,1
+priya@company.com,arjun@company.com,Invoice Attached,12:03,0
+it@company.com,sneha@company.com,Team Lunch,18:46,0
+ceo@company.com,priya@company.com,Leave Request,12:17,0
+sneha@company.com,cfo@company.com,Leave Request,11:50,0
+hr@company.com,rahul@company.com,Invoice Attached,18:14,0
+cfo@company.com,arjun@company.com,Holiday Schedule,13:49,0
+it@company.com,arjun@company.com,New Policy Update,09:33,0
+rahul@company.com,it@company.com,Project Update,18:12,0
+ceo@company.com,priya@company.com,Weekly Report,09:10,0
+coo_fake@gmail.com,cfo@company.com,Password Expired - Reset Now,03:07,1
+partner@business.com,it@company.com,Leave Request,10:40,0
+support@company.com,manager@company.com,Performance Review,10:46,0
+priya@company.com,rahul@company.com,Weekly Report,17:03,0
+cfo@company.com,support@company.com,Weekly Report,17:23,0
+john@company.com,ceo@company.com,Performance Review,16:06,0
+admin-fake@hotmail.com,admin@company.com,Password Expired - Reset Now,00:57,1
+sneha@company.com,arjun@company.com,Project Update,10:53,0
+it-support-fake@gmail.com,admin@company.com,Urgent: Approve Payment,23:54,1
+arjun@company.com,arjun@company.com,Meeting Tomorrow,17:26,0
+coo_fake@gmail.com,cfo@company.com,Click This Link To Verify Your Account,22:16,1
+arjun@company.com,john@company.com,Invoice Attached,16:13,0
+support@company.com,sneha@company.com,Budget Discussion,18:51,0
+manager@company.com,coo@company.com,Client Feedback,12:06,0
+vendor@supplier.com,arjun@company.com,Team Lunch,14:08,0
+it-support-fake@gmail.com,finance@company.com,Your Account Will Be Blocked,02:11,1
+hr@company.com,arjun@company.com,Client Feedback,10:14,0
+hr@company.com,cfo@company.com,Team Lunch,11:32,0
+john@company.com,john@company.com,Client Feedback,09:50,0
+noreply@amazon.com,john@company.com,Weekly Report,10:25,0
+newsletter@news.com,manager@company.com,Performance Review,13:07,0
+hr@company.com,admin@company.com,Invoice Attached,13:44,0
+support@company.com,hr@company.com,Invoice Attached,14:20,0
+admin-fake@hotmail.com,finance@company.com,Your Account Will Be Blocked,02:19,1
+sneha@company.com,coo@company.com,Meeting Tomorrow,10:22,0
+priya@company.com,cfo@company.com,Client Feedback,18:47,0
+coo_fake@gmail.com,finance@company.com,Click This Link To Verify Your Account,23:08,1
+ceo@company.com,rahul@company.com,Budget Discussion,13:36,0
+partner@business.com,coo@company.com,Team Lunch,15:00,0
+ceo@company.com,it@company.com,Leave Request,18:20,0
+admin@company.com,manager@company.com,Team Lunch,16:25,0
+rahul@company.com,priya@company.com,Holiday Schedule,15:21,0
+vendor@supplier.com,admin@company.com,Invoice Attached,16:04,0
+hr@company.com,rahul@company.com,Leave Request,12:16,0
+hr@company.com,sneha@company.com,Weekly Report,14:26,0
+cfo@company.com,sales@company.com,Budget Discussion,11:37,0
+coo@company.com,arjun@company.com,Client Feedback,16:53,0
+rahul@company.com,it@company.com,Budget Discussion,13:15,0
+coo_fake@gmail.com,cfo@company.com,Confidential: Wire Transfer Needed,23:17,1
+admin-fake@hotmail.com,hr@company.com,Verify Your Login Immediately,02:29,1
+admin-fake@hotmail.com,cfo@company.com,Click This Link To Verify Your Account,02:57,1
+coo_fake@gmail.com,finance@company.com,Your Account Will Be Blocked,03:26,1
+cfo_fake@yahoo.com,ceo@company.com,Urgent Salary Transfer - Confidential,01:22,1
+sneha@company.com,sales@company.com,Training Session,17:51,0
+vendor@supplier.com,sales@company.com,Client Feedback,12:28,0
+vendor@supplier.com,finance@company.com,Training Session,15:05,0
+cfo_fake@yahoo.com,cfo@company.com,Password Expired - Reset Now,22:56,1
+it-support-fake@gmail.com,ceo@company.com,Click This Link To Verify Your Account,00:25,1
+hr@company.com,rahul@company.com,Meeting Tomorrow,14:51,0
+ceo_fake@outlook.com,finance@company.com,Urgent Salary Transfer - Confidential,23:28,1
+newsletter@news.com,support@company.com,Holiday Schedule,11:28,0
+finance@company.com,it@company.com,Invoice Attached,14:29,0
+cfo_fake@yahoo.com,hr@company.com,Urgent: Transfer Money Immediately,02:26,1
+hr_fake@outlook.com,admin@company.com,Your Account Will Be Blocked,22:53,1
+it-support-fake@gmail.com,ceo@company.com,Click This Link To Verify Your Account,01:46,1
+hr_fake@outlook.com,admin@company.com,Password Expired - Reset Now,02:53,1
+rahul@company.com,sales@company.com,New Policy Update,09:46,0
+it-support-fake@gmail.com,admin@company.com,Security Alert - Action Required,23:37,1
+ceo@company-secure.com,hr@company.com,Password Expired - Reset Now,02:16,1
+priya@company.com,hr@company.com,Client Feedback,15:11,0
+it-support-fake@gmail.com,ceo@company.com,Click This Link To Verify Your Account,22:41,1
+admin@company.com,ceo@company.com,Invoice Attached,15:15,0
+newsletter@news.com,priya@company.com,Performance Review,10:53,0
+ceo@company-secure.com,hr@company.com,Urgent Salary Transfer - Confidential,03:57,1
+newsletter@news.com,finance@company.com,Client Feedback,15:39,0
+coo@company.com,arjun@company.com,Project Update,18:14,0
+client@gmail.com,support@company.com,Project Update,16:26,0
+sneha@company.com,sneha@company.com,Leave Request,16:17,0
+it@company.com,priya@company.com,Invoice Attached,09:02,0
+hr_fake@outlook.com,hr@company.com,Urgent: Approve Payment,22:26,1
+sneha@company.com,admin@company.com,New Policy Update,17:32,0
+partner@business.com,sneha@company.com,New Policy Update,09:48,0
+priya@company.com,arjun@company.com,Meeting Tomorrow,15:03,0
+hr_fake@outlook.com,admin@company.com,Confidential: Wire Transfer Needed,01:32,1
+coo_fake@gmail.com,cfo@company.com,Password Expired - Reset Now,22:09,1
+john@company.com,rahul@company.com,Meeting Tomorrow,13:22,0
+hr_fake@outlook.com,admin@company.com,Urgent: Transfer Money Immediately,23:50,1
+priya@company.com,priya@company.com,Client Feedback,15:10,0
+hr@company.com,john@company.com,Performance Review,18:03,0
+rahul@company.com,john@company.com,Weekly Report,11:40,0
+finance@company.com,sneha@company.com,Client Feedback,16:02,0
+coo_fake@gmail.com,hr@company.com,Security Alert - Action Required,23:40,1
+it@company.com,john@company.com,Training Session,12:40,0
+finance@company.com,cfo@company.com,Project Update,13:54,0
+manager@company.com,it@company.com,Meeting Tomorrow,13:34,0
+hr@company.com,sales@company.com,Budget Discussion,09:11,0
+sneha@company.com,john@company.com,Holiday Schedule,11:40,0
+partner@business.com,support@company.com,Project Update,10:49,0
+arjun@company.com,rahul@company.com,Team Lunch,17:37,0
+hr@company.com,sneha@company.com,Training Session,14:50,0
+ceo@company.com,john@company.com,New Policy Update,18:15,0
+finance@company.com,admin@company.com,Meeting Tomorrow,11:32,0
+hr_fake@outlook.com,cfo@company.com,Your Account Will Be Blocked,02:52,1
+ceo@company-secure.com,hr@company.com,Confidential: Wire Transfer Needed,23:56,1
+ceo@company.com,support@company.com,Holiday Schedule,13:41,0
+it@company.com,support@company.com,Invoice Attached,15:26,0
+john@company.com,rahul@company.com,Invoice Attached,18:43,0
+ceo@company.com,cfo@company.com,Holiday Schedule,10:18,0
+coo_fake@gmail.com,hr@company.com,Click This Link To Verify Your Account,22:32,1
+admin-fake@hotmail.com,cfo@company.com,Urgent Salary Transfer - Confidential,00:54,1
+it-support-fake@gmail.com,cfo@company.com,Urgent: Gift Cards Required,03:33,1
+john@company.com,admin@company.com,Team Lunch,15:52,0
+it-support-fake@gmail.com,cfo@company.com,Your Account Will Be Blocked,02:46,1
+it-support-fake@gmail.com,ceo@company.com,Click This Link To Verify Your Account,01:46,1
+john@company.com,john@company.com,Project Update,11:59,0
+ceo@company-secure.com,finance@company.com,Confidential: Wire Transfer Needed,01:09,1
+sneha@company.com,hr@company.com,Team Lunch,13:58,0
+it-support-fake@gmail.com,admin@company.com,Urgent: Gift Cards Required,02:44,1
+ceo@company.com,ceo@company.com,New Policy Update,13:34,0
+admin-fake@hotmail.com,admin@company.com,Security Alert - Action Required,01:36,1
+partner@business.com,arjun@company.com,Client Feedback,11:59,0
+support@company.com,hr@company.com,Performance Review,16:06,0
+priya@company.com,finance@company.com,Project Update,14:42,0
+sales@company.com,it@company.com,Invoice Attached,18:44,0
+sneha@company.com,admin@company.com,Client Feedback,09:35,0
+it@company.com,arjun@company.com,Holiday Schedule,09:07,0
+manager@company.com,rahul@company.com,Meeting Tomorrow,11:32,0
+newsletter@news.com,rahul@company.com,Invoice Attached,10:53,0
+sales@company.com,john@company.com,Holiday Schedule,17:40,0
+coo_fake@gmail.com,cfo@company.com,Urgent: Transfer Money Immediately,22:37,1
+hr_fake@outlook.com,cfo@company.com,Verify Your Login Immediately,03:55,1
+coo_fake@gmail.com,finance@company.com,Security Alert - Action Required,00:50,1
+ceo_fake@outlook.com,hr@company.com,Urgent: Gift Cards Required,23:54,1
+client@gmail.com,it@company.com,Training Session,13:10,0
+hr@company.com,arjun@company.com,Invoice Attached,11:37,0
+john@company.com,arjun@company.com,Leave Request,14:20,0
+it@company.com,cfo@company.com,Client Feedback,13:40,0
+sneha@company.com,hr@company.com,Team Lunch,12:26,0
+finance@company.com,ceo@company.com,Leave Request,17:29,0
+cfo@company.com,rahul@company.com,New Policy Update,15:13,0
+coo@company.com,manager@company.com,Meeting Tomorrow,18:35,0
+cfo@company.com,arjun@company.com,Holiday Schedule,14:05,0
+hr_fake@outlook.com,ceo@company.com,Confidential: Wire Transfer Needed,02:23,1
+ceo@company.com,john@company.com,New Policy Update,16:26,0
+newsletter@news.com,priya@company.com,Weekly Report,09:22,0
+admin-fake@hotmail.com,admin@company.com,Urgent: Transfer Money Immediately,22:44,1
+rahul@company.com,admin@company.com,Budget Discussion,12:18,0
+it-support-fake@gmail.com,finance@company.com,Urgent Salary Transfer - Confidential,01:51,1
+it-support-fake@gmail.com,admin@company.com,Your Account Will Be Blocked,23:16,1
+sneha@company.com,it@company.com,New Policy Update,13:52,0
+partner@business.com,hr@company.com,Training Session,17:26,0
+admin-fake@hotmail.com,hr@company.com,Urgent Salary Transfer - Confidential,22:15,1
+manager@company.com,sales@company.com,Holiday Schedule,14:30,0
+ceo_fake@outlook.com,finance@company.com,Click This Link To Verify Your Account,22:41,1
+it@company.com,john@company.com,Performance Review,11:08,0
+client@gmail.com,sneha@company.com,Team Lunch,11:16,0
+client@gmail.com,ceo@company.com,Budget Discussion,15:50,0
+priya@company.com,rahul@company.com,Performance Review,10:40,0
+john@company.com,sneha@company.com,Leave Request,15:31,0
+support@company.com,coo@company.com,Leave Request,13:02,0
+ceo@company-secure.com,cfo@company.com,Your Account Will Be Blocked,01:45,1
+cfo@company.com,sales@company.com,Leave Request,11:34,0
+ceo@company.com,manager@company.com,Weekly Report,12:04,0
+sneha@company.com,cfo@company.com,Training Session,16:22,0
+client@gmail.com,arjun@company.com,New Policy Update,16:17,0
+client@gmail.com,hr@company.com,Performance Review,12:06,0
+sales@company.com,sales@company.com,Weekly Report,17:58,0
+ceo@company-secure.com,hr@company.com,Your Account Will Be Blocked,01:58,1
+ceo_fake@outlook.com,admin@company.com,Security Alert - Action Required,03:51,1
+sneha@company.com,john@company.com,Holiday Schedule,10:30,0
+ceo@company.com,coo@company.com,Budget Discussion,15:08,0
+it@company.com,rahul@company.com,Budget Discussion,15:38,0
+hr_fake@outlook.com,finance@company.com,Security Alert - Action Required,23:42,1
+partner@business.com,ceo@company.com,Leave Request,13:14,0
+manager@company.com,sneha@company.com,New Policy Update,13:59,0
+support@company-helpdesk.com,finance@company.com,Click This Link To Verify Your Account,00:00,1
+client@gmail.com,priya@company.com,Training Session,16:28,0
+finance@company.com,coo@company.com,Weekly Report,13:39,0
+sales@company.com,priya@company.com,Holiday Schedule,12:39,0
+priya@company.com,sneha@company.com,Project Update,16:55,0
+cfo@company.com,it@company.com,Leave Request,10:49,0
+cfo@company.com,finance@company.com,Weekly Report,18:15,0
+it@company.com,arjun@company.com,Meeting Tomorrow,15:50,0
+cfo@company.com,admin@company.com,Meeting Tomorrow,17:03,0
+vendor@supplier.com,coo@company.com,Project Update,18:04,0
+hr@company.com,manager@company.com,Client Feedback,13:50,0
+john@company.com,sales@company.com,Performance Review,16:14,0
+ceo@company.com,it@company.com,Invoice Attached,15:54,0
+ceo_fake@outlook.com,admin@company.com,Urgent Salary Transfer - Confidential,00:24,1
+partner@business.com,arjun@company.com,Client Feedback,17:09,0
+hr_fake@outlook.com,cfo@company.com,Urgent: Approve Payment,00:25,1
+coo_fake@gmail.com,cfo@company.com,Verify Your Login Immediately,22:37,1
+coo@company.com,support@company.com,Performance Review,18:36,0
+hr_fake@outlook.com,hr@company.com,Urgent Salary Transfer - Confidential,02:16,1
+admin@company.com,sneha@company.com,Project Update,15:17,0
+arjun@company.com,hr@company.com,Holiday Schedule,18:39,0
+partner@business.com,rahul@company.com,Leave Request,13:25,0
+admin@company.com,ceo@company.com,Project Update,15:21,0
+noreply@amazon.com,ceo@company.com,Meeting Tomorrow,13:13,0
+arjun@company.com,coo@company.com,Budget Discussion,12:59,0
+coo_fake@gmail.com,hr@company.com,Urgent Salary Transfer - Confidential,01:28,1
+noreply@amazon.com,sales@company.com,Weekly Report,10:17,0
+hr_fake@outlook.com,ceo@company.com,Urgent: Gift Cards Required,22:03,1
+arjun@company.com,cfo@company.com,Performance Review,11:17,0
+it-support-fake@gmail.com,ceo@company.com,Urgent: Approve Payment,02:41,1
+john@company.com,cfo@company.com,Holiday Schedule,10:30,0
+ceo@company.com,it@company.com,Leave Request,13:36,0
+hr@company.com,hr@company.com,Holiday Schedule,18:04,0
+coo@company.com,rahul@company.com,Performance Review,17:18,0
+john@company.com,john@company.com,Invoice Attached,14:09,0
+hr@company.com,ceo@company.com,Leave Request,16:04,0
+arjun@company.com,ceo@company.com,Client Feedback,14:46,0
+partner@business.com,sales@company.com,Invoice Attached,10:19,0
+manager@company.com,it@company.com,New Policy Update,13:04,0
+cfo@company.com,manager@company.com,New Policy Update,16:15,0
+admin-fake@hotmail.com,hr@company.com,Password Expired - Reset Now,22:21,1
+ceo@company-secure.com,ceo@company.com,Urgent: Gift Cards Required,23:06,1
+admin-fake@hotmail.com,hr@company.com,Urgent: Approve Payment,02:52,1
+arjun@company.com,admin@company.com,Leave Request,14:06,0
+priya@company.com,manager@company.com,Team Lunch,14:42,0
+cfo@company.com,hr@company.com,Training Session,15:31,0
+coo@company.com,support@company.com,Leave Request,18:46,0
+sneha@company.com,priya@company.com,Leave Request,09:15,0
+it@company.com,admin@company.com,Training Session,16:23,0
+finance@company.com,support@company.com,Leave Request,17:43,0
+ceo@company.com,admin@company.com,Team Lunch,15:09,0
+support@company-helpdesk.com,finance@company.com,Confidential: Wire Transfer Needed,22:10,1
+support@company-helpdesk.com,admin@company.com,Urgent: Gift Cards Required,01:06,1
+it@company.com,support@company.com,Client Feedback,13:25,0
+finance@company.com,ceo@company.com,Invoice Attached,17:59,0
+rahul@company.com,sneha@company.com,Holiday Schedule,09:40,0
+admin@company.com,cfo@company.com,Training Session,10:43,0
+ceo@company-secure.com,ceo@company.com,Security Alert - Action Required,00:55,1
+it-support-fake@gmail.com,finance@company.com,Confidential: Wire Transfer Needed,23:26,1
+sales@company.com,it@company.com,New Policy Update,16:29,0
+ceo@company.com,coo@company.com,Project Update,11:34,0
+hr@company.com,rahul@company.com,Performance Review,17:52,0
+it@company.com,support@company.com,Weekly Report,17:49,0
+it-support-fake@gmail.com,finance@company.com,Urgent: Transfer Money Immediately,00:12,1
+hr@company.com,cfo@company.com,Weekly Report,16:20,0
+partner@business.com,cfo@company.com,Project Update,10:19,0
+arjun@company.com,admin@company.com,Invoice Attached,16:01,0
+finance@company.com,admin@company.com,Performance Review,17:33,0
+arjun@company.com,it@company.com,Invoice Attached,12:14,0
+coo@company.com,it@company.com,New Policy Update,10:19,0
+hr_fake@outlook.com,hr@company.com,Security Alert - Action Required,01:31,1
+sneha@company.com,ceo@company.com,Client Feedback,12:47,0
+cfo@company.com,sales@company.com,Budget Discussion,11:02,0
+support@company-helpdesk.com,hr@company.com,Urgent Salary Transfer - Confidential,02:07,1
+sneha@company.com,priya@company.com,Invoice Attached,16:54,0
+admin@company.com,rahul@company.com,Invoice Attached,10:54,0
+sales@company.com,hr@company.com,New Policy Update,10:22,0
+rahul@company.com,manager@company.com,Weekly Report,18:42,0
+cfo@company.com,sales@company.com,Team Lunch,10:33,0
+it@company.com,ceo@company.com,Leave Request,11:50,0
+priya@company.com,priya@company.com,Holiday Schedule,13:19,0
+cfo_fake@yahoo.com,finance@company.com,Verify Your Login Immediately,01:10,1
+ceo_fake@outlook.com,admin@company.com,Urgent: Approve Payment,23:50,1
+admin@company.com,sales@company.com,Weekly Report,17:10,0
+it-support-fake@gmail.com,finance@company.com,Urgent Salary Transfer - Confidential,02:10,1
+sales@company.com,it@company.com,Training Session,13:18,0
+admin-fake@hotmail.com,cfo@company.com,Urgent Salary Transfer - Confidential,03:55,1
+arjun@company.com,john@company.com,Invoice Attached,11:00,0
+it-support-fake@gmail.com,finance@company.com,Urgent: Gift Cards Required,23:11,1
+admin@company.com,manager@company.com,Client Feedback,14:36,0
+newsletter@news.com,support@company.com,Invoice Attached,11:12,0
+coo_fake@gmail.com,finance@company.com,Urgent: Gift Cards Required,22:53,1
+hr@company.com,rahul@company.com,Training Session,16:48,0
+cfo@company.com,manager@company.com,New Policy Update,13:44,0
+manager@company.com,manager@company.com,Project Update,17:14,0
+hr_fake@outlook.com,ceo@company.com,Verify Your Login Immediately,23:56,1
+it@company.com,ceo@company.com,Performance Review,13:46,0
+admin@company.com,ceo@company.com,Client Feedback,10:12,0
+sneha@company.com,arjun@company.com,Meeting Tomorrow,13:55,0
+arjun@company.com,rahul@company.com,Invoice Attached,14:19,0
+arjun@company.com,finance@company.com,Performance Review,17:42,0
+vendor@supplier.com,john@company.com,Performance Review,11:52,0
+arjun@company.com,sales@company.com,Budget Discussion,14:19,0
+ceo@company-secure.com,admin@company.com,Urgent Salary Transfer - Confidential,01:28,1
+support@company.com,it@company.com,Project Update,17:29,0
+finance@company.com,coo@company.com,Invoice Attached,14:47,0
+cfo@company.com,hr@company.com,Client Feedback,14:13,0
+noreply@amazon.com,ceo@company.com,Invoice Attached,16:42,0
+sales@company.com,priya@company.com,Team Lunch,15:23,0
+sales@company.com,sales@company.com,Meeting Tomorrow,17:12,0
+finance@company.com,rahul@company.com,Client Feedback,09:17,0
+support@company-helpdesk.com,ceo@company.com,Verify Your Login Immediately,00:06,1
+coo@company.com,cfo@company.com,Invoice Attached,18:47,0
+finance@company.com,finance@company.com,Performance Review,09:39,0
+admin-fake@hotmail.com,hr@company.com,Security Alert - Action Required,01:24,1
+arjun@company.com,it@company.com,Team Lunch,16:48,0
+admin@company.com,ceo@company.com,Budget Discussion,17:14,0
+support@company.com,john@company.com,Holiday Schedule,17:09,0
+admin-fake@hotmail.com,cfo@company.com,Urgent: Gift Cards Required,00:43,1
+finance@company.com,support@company.com,Budget Discussion,15:04,0
+rahul@company.com,manager@company.com,Weekly Report,16:40,0
+hr@company.com,arjun@company.com,Invoice Attached,15:31,0
+it@company.com,finance@company.com,Holiday Schedule,18:03,0
+cfo_fake@yahoo.com,admin@company.com,Urgent: Transfer Money Immediately,01:16,1
+sneha@company.com,ceo@company.com,New Policy Update,17:43,0
+sneha@company.com,coo@company.com,Leave Request,16:56,0
+sneha@company.com,ceo@company.com,Weekly Report,14:50,0
+partner@business.com,ceo@company.com,Performance Review,11:56,0
+john@company.com,rahul@company.com,Weekly Report,10:32,0
+support@company.com,sales@company.com,Training Session,13:26,0
+cfo@company.com,ceo@company.com,Training Session,14:51,0
+admin@company.com,sneha@company.com,Budget Discussion,13:49,0
+cfo@company.com,cfo@company.com,Performance Review,13:26,0
+coo@company.com,rahul@company.com,Team Lunch,15:17,0
+admin@company.com,manager@company.com,Budget Discussion,10:45,0
+support@company.com,support@company.com,Budget Discussion,17:00,0
+finance@company.com,sneha@company.com,Leave Request,15:50,0
+priya@company.com,sales@company.com,Budget Discussion,14:03,0
+ceo_fake@outlook.com,hr@company.com,Password Expired - Reset Now,01:53,1
+admin@company.com,it@company.com,New Policy Update,13:54,0
+support@company.com,sales@company.com,Invoice Attached,15:20,0
